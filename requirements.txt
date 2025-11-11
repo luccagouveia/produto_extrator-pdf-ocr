@@ -1,0 +1,5 @@
+pytesseract
+PyMuPDF
+Pillow
+PyPDF2
+tqdm
